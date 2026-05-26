@@ -1,0 +1,14 @@
+<section class="ministers-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="title">Kerala Cabinet 2026</h2>
+      <p class="subtitle">Meet the newly elected Minister of Kerala and their designated portfolio.</p>
+    </div>
+    
+    <div class="ministers-grid">
+      @for (m of ministers; track $index) {
+        <app-card [minister]="m"></app-card>
+      }
+    </div>
+  </div>
+</section>

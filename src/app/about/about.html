@@ -1,0 +1,19 @@
+<div class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+  <div class="text-center mb-12">
+    <h1 class="text-4xl font-extrabold text-gray-900 mb-4">Kerala 2026 Cabinet Ministers</h1>
+    <p class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
+      Following the May 2026 assembly elections, the United Democratic Front (UDF) formed the new government in Kerala. Led by Chief Minister V.D. Satheesan, the new cabinet brings a blend of veteran leadership and fresh perspectives to drive the state's growth, welfare, and infrastructure development.
+    </p>
+  </div>
+
+  <div class="mt-12 space-y-8 text-left">
+    @for (minister of ministers; track minister.name) {
+      <div class="border-b border-gray-200 pb-6 last:border-0">
+        <h2 class="text-2xl font-bold text-gray-900 mb-2">{{ minister.name }}</h2>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          Serving as the <strong class="text-gray-900">{{ minister.role }}</strong>, handling the portfolio for {{ minister.portfolio }}.
+        </p>
+      </div>
+    }
+  </div>
+</div>
